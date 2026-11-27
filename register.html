@@ -4,49 +4,60 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>ระบบลงทะเบียนนักศึกษาใหม่</title>
+    <linkrel="stylesheet" href="style.css">
 </head>
 <body>
 
     <header>
+        
         <h1>ระบบลงทะเบียนนักศึกษาใหม่</h1>
         <p>กรุณากรอกข้อมูลให้ครบถ้วนและถูกต้อง เพื่อใช้ในการลงทะเบียนเข้าศึกษา</p>
     </header>
+<div class="content">
 
     <main>
         <form>
 
             <fieldset>
                 <legend>ข้อมูลการเข้าสู่ระบบ</legend>
-
+            <div calss="footer-group">
                 <p>
-                    <label for="username">ชื่อผู้ใช้ (Username):</label>
+                    <label for="username">ชื่อผู้ใช้ (Username): <span 
+                        class="required">*</span></label>
                     <input type="text" id="username" name="username" required>
                 </p>
+            </div>
 
+            <div class="footer-group">
                 <p>
-                    <label for="password">รหัสผ่าน (Password):</label>
+                    <label for="password">รหัสผ่าน (Password):<spen
+                         class="required">*</spen></label>
                     <input type="password" id="password" name="password" required>
                 </p>
+            </div>
             </fieldset>
 
             <fieldset>
                 <legend>ข้อมูลส่วนตัว</legend>
-
+            <div class="footer-group">
                 <p>
                     <label for="fullname">ชื่อ-นามสกุล:</label>
                     <input type="text" id="fullname" name="fullname" placeholder="เช่น นายกนกพันธุ์ บุญรัตน์ ">
                 </p>
-
+            </div>
+            <div class="footer-group">
                 <p>
                     <label for="email">อีเมล:</label>
                     <input type="email" id="email" name="email">
                 </p>
-
+            </div>
+            <div class="footer-group">
                 <p>
                     <label for="birthdate">วัน/เดือน/ปีเกิด:</label>
                     <input type="date" id="birthdate" name="birthdate">
                 </p>
-
+            </div>
+            <div class="footer-group">
                 <p>
                     เพศ:
                     <input type="radio" id="gender-male" name="gender" value="male">
@@ -58,11 +69,12 @@
                     <input type="radio" id="gender-other" name="gender" value="other">
                     <label for="gender-other">อื่นๆ</label>
                 </p>
+            </div>
             </fieldset>
 
             <fieldset>
                 <legend>ข้อมูลการศึกษา</legend>
-
+            <div class="footer-group">
                 <p>
                     <label for="level">ระดับชั้น:</label>
                     <select id="level" name="level">
@@ -73,7 +85,8 @@
                         <option value="vochc2">ปวส.2</option>
                     </select>
                 </p>
-
+            </div>
+            <div class="footer-group">
                 <p>
                     ความสนใจเพิ่มเติม:
                     <input type="checkbox" id="interest-web" name="interest" value="web_design">
@@ -85,24 +98,28 @@
                     <input type="checkbox" id="interest-coding" name="interest" value="coding">
                     <label for="interest-coding">Coding</label>
                 </p>
-
+             </div>
+             <div class="footer-group">
                 <p>
                     <label for="address">ที่อยู่ปัจจุบัน:</label><br>
                     <textarea id="address" name="address" rows="4" cols="50"></textarea>
                 </p>
+            </div>
             </fieldset>
 
             <!-- ปุ่มดำเนินการ -->
+             
             <p>
                 <button type="submit">ลงทะเบียน</button>
                 <button type="reset">ล้างข้อมูล</button>
             </p>
-
+            
         </form>
     </main>
-
+</div>
     <footer>
         <p>สงวนลิขสิทธิ์ 2026 แผนกวิชาเทคโนโลยีสารสนเทศ วิทยาลัยเทคนิคสุราษฎร์ธานี</p>
+    
     </footer>
 
 </body>
